@@ -8,3 +8,4 @@ services:
     volumes:
       - ./workspace:/app/workspace
       - ./agent.db:/app/backend/agent.db
+
