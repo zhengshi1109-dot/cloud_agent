@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云端Agent助手工作台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h3>会话列表</h3>
+            <button id="new-session" class="btn primary">新建会话</button>
+        </div>
+        <div id="session-list" class="session-list"></div>
+    </aside>
+
+    <main class="main-panel">
+        <div class="top-bar">
+            <span id="current-title">请选择或新建会话</span>
+        </div>
+
+        <div class="content-row">
+            <div class="chat-box">
+                <div id="msg-list" class="msg-list"></div>
+                <div class="log-wrap">
+                    <pre id="agent-log" class="agent-log"></pre>
+                </div>
+            </div>
+
+            <div class="file-panel">
+                <h4>会话文件</h4>
+                <input type="file" id="file-input">
+                <button id="upload-btn" class="btn">上传文件</button>
+                <div id="file-list" class="file-list"></div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <textarea id="prompt-input" placeholder="输入任务指令，例如：帮我写一个图片压缩脚本"></textarea>
+            <button id="send-btn" class="btn primary">提交任务</button>
+        </div>
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
